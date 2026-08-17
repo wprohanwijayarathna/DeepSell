@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f19"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="dialGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="32" fill="url(#bgGrad3)"/>
+  <!-- Watch Strap Top -->
+  <rect x="250" y="80" width="100" height="150" rx="14" fill="#334155"/>
+  <!-- Watch Strap Bottom -->
+  <rect x="250" y="370" width="100" height="150" rx="14" fill="#334155"/>
+  <!-- Titanium Case -->
+  <circle cx="300" cy="300" r="140" fill="#64748b" stroke="#94a3b8" stroke-width="6"/>
+  <circle cx="300" cy="300" r="128" fill="#0f172a"/>
+  <!-- Display Screen -->
+  <circle cx="300" cy="300" r="115" fill="url(#dialGrad)"/>
+  <!-- Dial Details -->
+  <text x="300" y="275" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="28" font-weight="800" text-anchor="middle">10:42</text>
+  <text x="300" y="315" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="600" text-anchor="middle">MON, 17 AUG</text>
+  <circle cx="300" cy="360" r="16" fill="#0ea5e9" opacity="0.2"/>
+  <path d="M292 360 L297 355 L303 365 L308 358" stroke="#38bdf8" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

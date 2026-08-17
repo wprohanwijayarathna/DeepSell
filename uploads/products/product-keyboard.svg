@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <rect width="600" height="600" rx="32" fill="#0b0f19"/>
+  <!-- Base Chassis -->
+  <rect x="80" y="200" width="440" height="200" rx="18" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+  <!-- Key rows -->
+  <g fill="#334155" stroke="#0ea5e9" stroke-width="1.5">
+    <!-- Row 1 -->
+    <rect x="105" y="220" width="30" height="30" rx="5"/>
+    <rect x="145" y="220" width="30" height="30" rx="5"/>
+    <rect x="185" y="220" width="30" height="30" rx="5"/>
+    <rect x="225" y="220" width="30" height="30" rx="5"/>
+    <rect x="265" y="220" width="30" height="30" rx="5"/>
+    <rect x="305" y="220" width="30" height="30" rx="5"/>
+    <rect x="345" y="220" width="30" height="30" rx="5"/>
+    <rect x="385" y="220" width="30" height="30" rx="5"/>
+    <rect x="425" y="220" width="30" height="30" rx="5"/>
+    <rect x="465" y="220" width="30" height="30" rx="5"/>
+    <!-- Row 2 -->
+    <rect x="105" y="260" width="40" height="30" rx="5"/>
+    <rect x="155" y="260" width="30" height="30" rx="5"/>
+    <rect x="195" y="260" width="30" height="30" rx="5"/>
+    <rect x="235" y="260" width="30" height="30" rx="5"/>
+    <rect x="275" y="260" width="30" height="30" rx="5"/>
+    <rect x="315" y="260" width="30" height="30" rx="5"/>
+    <rect x="355" y="260" width="30" height="30" rx="5"/>
+    <rect x="395" y="260" width="30" height="30" rx="5"/>
+    <rect x="435" y="260" width="60" height="30" rx="5"/>
+    <!-- Spacebar Row -->
+    <rect x="105" y="340" width="45" height="30" rx="5"/>
+    <rect x="160" y="340" width="40" height="30" rx="5"/>
+    <rect x="210" y="340" width="180" height="30" rx="5" fill="#0284c7"/>
+    <rect x="400" y="340" width="45" height="30" rx="5"/>
+    <rect x="455" y="340" width="40" height="30" rx="5"/>
+  </g>
+  <text x="300" y="450" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="2">RGB MECHANICAL KEYBOARD</text>
+</svg>

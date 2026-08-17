@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <rect width="400" height="400" rx="24" fill="#0f172a"/>
+  <!-- Gamepad / Gear Icon -->
+  <path d="M120 150 C100 150, 80 180, 80 230 C80 270, 110 280, 130 250 L160 210 L240 210 L270 250 C290 280, 320 270, 320 230 C320 180, 300 150, 280 150 Z" fill="#1e293b" stroke="#38bdf8" stroke-width="4"/>
+  <!-- D-pad -->
+  <rect x="130" y="180" width="10" height="30" rx="3" fill="#38bdf8"/>
+  <rect x="120" y="190" width="30" height="10" rx="3" fill="#38bdf8"/>
+  <!-- Buttons -->
+  <circle cx="260" cy="185" r="5" fill="#f59e0b"/>
+  <circle cx="275" cy="195" r="5" fill="#ef4444"/>
+  <circle cx="245" cy="195" r="5" fill="#10b981"/>
+  <circle cx="260" cy="205" r="5" fill="#3b82f6"/>
+</svg>

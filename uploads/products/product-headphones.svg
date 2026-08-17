@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" rx="32" fill="url(#bgGrad)"/>
+  <circle cx="300" cy="300" r="180" fill="#38bdf8" opacity="0.06"/>
+  <!-- Headband -->
+  <path d="M190 320 C180 170, 420 170, 410 320" fill="none" stroke="url(#accentGrad)" stroke-width="26" stroke-linecap="round" filter="url(#glow)"/>
+  <!-- Inner Cushion -->
+  <path d="M210 270 C220 200, 380 200, 390 270" fill="none" stroke="#475569" stroke-width="12" stroke-linecap="round"/>
+  <!-- Left Ear Cup -->
+  <g transform="translate(150, 270)">
+    <rect x="0" y="0" width="65" height="115" rx="32" fill="#1e293b" stroke="#38bdf8" stroke-width="4"/>
+    <rect x="12" y="15" width="41" height="85" rx="20" fill="#0f172a"/>
+    <circle cx="32" cy="57" r="12" fill="#2563eb" opacity="0.8"/>
+  </g>
+  <!-- Right Ear Cup -->
+  <g transform="translate(385, 270)">
+    <rect x="0" y="0" width="65" height="115" rx="32" fill="#1e293b" stroke="#38bdf8" stroke-width="4"/>
+    <rect x="12" y="15" width="41" height="85" rx="20" fill="#0f172a"/>
+    <circle cx="32" cy="57" r="12" fill="#2563eb" opacity="0.8"/>
+  </g>
+  <!-- Badge -->
+  <rect x="220" y="440" width="160" height="34" rx="17" fill="#0369a1" opacity="0.3"/>
+  <text x="300" y="462" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="2">ANC STUDIO PRO</text>
+</svg>

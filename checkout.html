@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhatsApp Checkout — DeepSell</title>
+  <meta name="description" content="Complete your DeepSell order via WhatsApp with instant merchant validation.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body data-page="checkout">
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="brand-logo">
+          <img src="images/logo.png" alt="DeepSell Logo">
+        </a>
+
+        <nav class="nav-links">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="products.html" class="nav-link">Products</a>
+          <a href="cart.html" class="nav-link">Cart</a>
+          <a href="checkout.html" class="nav-link active">Checkout</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="cart.html" class="cart-btn" id="cart-button" title="View Cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+            <span class="cart-badge" id="header-cart-badge" style="display: none;">0</span>
+          </a>
+          <button class="menu-toggle-btn" id="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-overlay" id="mobile-drawer-overlay"></div>
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer">
+    <div class="drawer-header">
+      <div class="brand-logo"><img src="images/logo.png" alt="DeepSell Logo" style="height: 48px;"></div>
+      <button id="close-drawer-btn" style="font-size: 1.5rem; color: var(--text-dim);">&times;</button>
+    </div>
+    <div class="drawer-links">
+      <a href="index.html" class="drawer-link">🏠 Home</a>
+      <a href="products.html" class="drawer-link">🛍️ All Products</a>
+      <a href="cart.html" class="drawer-link">🛒 Cart (<span id="drawer-cart-badge">0</span>)</a>
+      <a href="checkout.html" class="drawer-link active">💬 WhatsApp Checkout</a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="container">
+      
+      <div style="padding: 2.5rem 0 1rem;">
+        <h1 style="font-size: 2.2rem; font-weight: 800; color: var(--text-white); margin-bottom: 0.5rem;">WhatsApp Checkout</h1>
+        <p style="color: var(--text-muted); font-size: 1rem;">Enter your delivery details to record your order and proceed directly to WhatsApp for real-time confirmation.</p>
+      </div>
+
+      <div class="checkout-layout">
+        
+        <!-- Left: Customer Information Form -->
+        <div class="checkout-card">
+          <h2 class="form-title">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <span>Customer &amp; Delivery Details</span>
+          </h2>
+
+          <form id="checkout-form">
+            <div class="form-group">
+              <label for="cust-name" class="form-label">Full Name <span style="color: var(--danger);">*</span></label>
+              <input type="text" id="cust-name" class="form-input" placeholder="e.g. John Silva" required>
+            </div>
+
+            <div class="form-group">
+              <label for="cust-phone" class="form-label">Phone / WhatsApp Number <span style="color: var(--danger);">*</span></label>
+              <input type="tel" id="cust-phone" class="form-input" placeholder="e.g. 0771234567 or +94771234567" required>
+            </div>
+
+            <div class="form-group">
+              <label for="cust-address" class="form-label">Delivery Address <span style="color: var(--danger);">*</span></label>
+              <textarea id="cust-address" class="form-textarea" placeholder="Street address, City, District, Postal code" required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="cust-note" class="form-label">Order Note / Special Instructions (Optional)</label>
+              <textarea id="cust-note" class="form-textarea" placeholder="e.g. Please deliver after 5 PM, or landmark near main gate..."></textarea>
+            </div>
+
+            <div class="whatsapp-guarantee-note">
+              <span style="font-size: 1.25rem;">💬</span>
+              <div>
+                <strong>Direct WhatsApp Verification</strong>
+                <p style="font-size: 0.8rem; margin-top: 0.2rem; opacity: 0.9;">
+                  When you submit, your order is securely saved into our database. You will then be redirected to WhatsApp to send your pre-formatted order details directly to our merchant team.
+                </p>
+              </div>
+            </div>
+
+            <button type="submit" id="checkout-submit-btn" class="btn btn-whatsapp btn-block btn-lg">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+              <span>Proceed with WhatsApp</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Order Summary Preview -->
+        <div class="cart-summary-box">
+          <h3 class="summary-title">Your Order Summary</h3>
+          <div id="checkout-items-list" style="margin-bottom: 1.5rem;">
+            <!-- Populated via CheckoutApp.renderOrderSummary() -->
+          </div>
+
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="checkout-subtotal">Rs. 0</span>
+          </div>
+          <div class="summary-row">
+            <span>Estimated Delivery</span>
+            <span style="color: var(--success); font-weight: 700;">Calculated on WhatsApp</span>
+          </div>
+          <div class="summary-row total-row">
+            <span>Total Payable</span>
+            <span id="checkout-total" style="color: var(--primary-light);">Rs. 0</span>
+          </div>
+
+          <div style="margin-top: 1.5rem; font-size: 0.8rem; color: var(--text-dim); text-align: center;">
+            🔒 Prices and stock are validated directly against MySQL upon order submission.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>&copy; 2026 <span class="store-name-text">DeepSell</span>. All rights reserved.</div>
+        <div>Direct WhatsApp checkout system.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

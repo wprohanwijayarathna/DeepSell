@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <rect width="400" height="400" rx="24" fill="#0f172a"/>
+  <!-- Bag Icon -->
+  <path d="M165 140 C165 115, 235 115, 235 140" fill="none" stroke="#64748b" stroke-width="8" stroke-linecap="round"/>
+  <path d="M125 150 C125 140, 275 140, 275 150 L285 290 C285 305, 115 305, 115 290 Z" fill="#1e293b" stroke="#38bdf8" stroke-width="4"/>
+  <rect x="140" y="190" width="120" height="80" rx="10" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+</svg>

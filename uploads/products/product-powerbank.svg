@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <rect width="600" height="600" rx="32" fill="#0f172a"/>
+  <!-- Power bank Body -->
+  <rect x="210" y="140" width="180" height="300" rx="28" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+  <!-- MagSafe Ring -->
+  <circle cx="300" cy="270" r="50" fill="none" stroke="#38bdf8" stroke-width="4" stroke-dasharray="10 6"/>
+  <circle cx="300" cy="270" r="16" fill="#0284c7" opacity="0.3"/>
+  <!-- LED battery indicators -->
+  <circle cx="270" cy="400" r="4" fill="#10b981"/>
+  <circle cx="290" cy="400" r="4" fill="#10b981"/>
+  <circle cx="310" cy="400" r="4" fill="#10b981"/>
+  <circle cx="330" cy="400" r="4" fill="#10b981"/>
+  <text x="300" y="480" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="2">10,000mAh MAGSAFE</text>
+</svg>
